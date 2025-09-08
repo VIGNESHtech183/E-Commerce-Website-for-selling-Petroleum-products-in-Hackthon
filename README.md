@@ -39,4 +39,4 @@ This project demonstrates the **end-to-end development of a full-stack web appli
 - **Nodemon** – Auto-restart backend server during development  
 - **Git & GitHub** – Version control and hosting  
 
---
+
